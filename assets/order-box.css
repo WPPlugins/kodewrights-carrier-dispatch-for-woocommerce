@@ -1,0 +1,20 @@
+#shipflow-box-root { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+#shipflow-box-root p { margin: 0; }
+#shipflow-box-root label { display: block; font-weight: 600; margin-block-end: 4px; }
+#shipflow-box-root input[type="text"], #shipflow-box-root input[type="number"], #shipflow-box-root input[type="tel"], #shipflow-box-root input[type="search"] { inline-size: 100%; }
+#shipflow-box-root fieldset { border: 0; margin: 0; padding: 0; display: grid; gap: 8px; }
+#shipflow-box-root legend { font-weight: 600; padding: 0; margin-block-end: 4px; }
+#shipflow-box-root fieldset label { font-weight: 400; display: flex; gap: 4px; align-items: start; margin: 0; }
+#shipflow-box-root fieldset input[type="radio"] { margin-block-start: 2px; flex: none; }
+#shipflow-box-root .shipflow-note { color: #50575e; font-size: 12px; display: block; }
+#shipflow-box-root .shipflow-cities { display: flex; flex-wrap: wrap; gap: 4px; margin-block-start: 6px; align-items: center; }
+#shipflow-box-root .shipflow-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+#shipflow-box-root .shipflow-test { background: #fcf0c3; padding: 4px 8px; font-weight: 600; }
+#shipflow-box-root .shipflow-error { border-inline-start: 4px solid #d63638; padding-inline-start: 8px; }
+#shipflow-box-root .shipflow-status { font-size: 14px; font-weight: 600; }
+#shipflow-box-root .shipflow-number { direction: ltr; unicode-bidi: isolate; user-select: all; overflow-wrap: anywhere; }
+#shipflow-box-root .shipflow-status { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+#shipflow-box-root .shipflow-status mark { margin: 0; }
+#shipflow-box-root .shipflow-tracking { display: grid; gap: 4px; justify-items: start; }
+#shipflow-box-root .shipflow-tracking .shipflow-number { font-family: Consolas, Monaco, monospace; font-size: 12px; }
+#shipflow-box-root .shipflow-warning { border-inline-start: 4px solid #dba617; padding-inline-start: 8px; }
